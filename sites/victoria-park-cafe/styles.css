@@ -1,0 +1,108 @@
+@font-face { font-family: "Gabarito"; src: url("fonts/gabarito.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Hanken Grotesk"; src: url("fonts/hanken-grotesk.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+
+:root {
+  --blush: #f7c5ce;
+  --galah: #d94f74;
+  --rose: #b52c54;
+  --wing: #3f4a57;
+  --mist: #e9edf1;
+  --plum: #35131f;
+  --gutter: clamp(1.25rem, 5vw, 5rem);
+  --display: "Gabarito", "Trebuchet MS", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--plum); font: 400 1.0625rem/1.6 "Hanken Grotesk", system-ui, sans-serif; }
+h1, h2, h3, p, ul, table, figure { margin: 0; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.05; text-wrap: balance; }
+h2 { font-size: clamp(2rem, 1.4rem + 2.6vw, 3.25rem); font-weight: 700; letter-spacing: -0.01em; }
+ul { padding: 0; list-style: none; }
+a { color: inherit; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid var(--rose); outline-offset: 3px; }
+.defs { position: absolute; }
+.skip { position: absolute; left: 1rem; top: -5rem; z-index: 5; padding: 0.75rem 1rem; background: var(--plum); color: #fff; }
+.skip:focus { top: 1rem; }
+
+/* Hero: the birds sit on a wire that runs the full width of the page */
+.hero { position: relative; background: var(--blush); padding: 1.25rem var(--gutter) 0; }
+.nav { display: flex; gap: 0.5rem 1.75rem; margin-left: -0.25rem; font-weight: 600; }
+.nav a { padding: 0.65rem 0.25rem; text-decoration: none; }
+.nav a:hover { text-decoration: underline; }
+.hero-copy { padding-top: clamp(1.75rem, 5vw, 4rem); }
+h1 { font-size: clamp(4.25rem, 21vw, 11rem); font-weight: 800; line-height: 0.84; letter-spacing: -0.035em; color: var(--rose); }
+.tagline { max-width: 24ch; margin-top: 1.25rem; font-size: clamp(1.25rem, 1.1rem + 0.8vw, 1.625rem); font-weight: 500; line-height: 1.35; }
+.hours-line { margin-top: 1rem; }
+.status { margin-top: 0.75rem; font-weight: 700; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+.button { padding: 0.8rem 1.4rem; border: 2px solid var(--plum); font-weight: 700; text-decoration: none; }
+.button-solid { background: var(--plum); color: #fff; }
+.button-solid:hover { background: var(--rose); border-color: var(--rose); }
+.button-line:hover { background: #fff; }
+
+.perch { position: relative; display: flex; justify-content: flex-end; margin: 1.5rem calc(var(--gutter) * -1) 0; padding-right: 9vw; }
+.perch::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--plum); }
+.galah { position: relative; display: block; width: clamp(8.5rem, 36vw, 10.5rem); aspect-ratio: 200 / 270; margin-bottom: calc(clamp(8.5rem, 36vw, 10.5rem) * -0.29); cursor: pointer; }
+.galah-b { transform: scaleX(-1); margin-left: 0.5rem; }
+.head { transform-origin: 96px 84px; transition: transform 0.25s ease-out; }
+.crest { transform-origin: 100px 46px; transform: rotate(32deg) scaleY(0.72); transition: transform 0.25s ease-out; }
+.galah.ruffled .crest { transform: none; }
+.galah.ruffled .head { transform: rotate(-12deg); }
+
+.about { display: grid; gap: 1.25rem; padding: clamp(5.5rem, 11vw, 8.5rem) var(--gutter) clamp(4rem, 8vw, 7rem); }
+.about p { max-width: 62ch; font-size: 1.125rem; }
+
+.menu { background: var(--wing); color: #fff; }
+.menu-inner { padding: clamp(3.5rem, 8vw, 6.5rem) var(--gutter); }
+.menu :focus-visible { outline-color: #fff; }
+.menu-groups { display: grid; gap: 3rem; margin-top: 2.25rem; }
+.menu h3 { font-size: 1.5rem; font-weight: 600; color: var(--blush); }
+.dishes li { display: grid; grid-template-columns: 1fr auto; gap: 0.15rem 1.5rem; padding: 1.1rem 0; border-bottom: 1px solid #6c7887; }
+.dish, .price { font-family: var(--display); font-size: 1.375rem; font-weight: 600; line-height: 1.25; }
+.price { font-variant-numeric: tabular-nums; }
+.note { grid-column: 1; max-width: 44ch; color: #dde2e8; }
+
+.gallery { padding: clamp(3.5rem, 8vw, 6.5rem) 0 0; }
+.gallery h2 { padding: 0 var(--gutter); }
+.strip { display: flex; margin-top: 2rem; overflow-x: auto; scroll-snap-type: x proximity; }
+.strip:focus-visible { outline-offset: -3px; outline-color: var(--plum); }
+.strip li { flex: 0 0 56vw; scroll-snap-align: start; }
+.strip .wide { flex-basis: 84vw; }
+.strip svg { display: block; width: 100%; height: auto; }
+
+.visit { display: grid; background: var(--mist); }
+.visit-details { padding: clamp(3.5rem, 8vw, 6.5rem) var(--gutter); }
+address { margin: 1.5rem 0 1rem; font-size: 1.25rem; font-style: normal; font-weight: 600; }
+address a { display: inline-block; padding: 0.4rem 0; color: var(--rose); }
+.visit p { max-width: 46ch; }
+table { width: 100%; max-width: 30rem; margin-top: 2rem; border-collapse: collapse; }
+caption { padding-bottom: 0.5rem; font-family: var(--display); font-size: 1.375rem; font-weight: 600; text-align: left; }
+th, td { padding: 0.55rem 0; border-bottom: 1px solid #bcc5cf; font-weight: 400; text-align: left; }
+td { text-align: right; font-variant-numeric: tabular-nums; }
+.today th, .today td { font-weight: 700; color: var(--rose); }
+.small { margin-top: 1rem; font-size: 0.9375rem; }
+.map { display: flex; flex-direction: column; min-height: 24rem; }
+.map svg { flex: 1; width: 100%; min-height: 0; height: 22rem; }
+.map figcaption { padding: 0.75rem var(--gutter); background: #fff; font-size: 0.9375rem; }
+
+.footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem 2rem; padding: 2rem var(--gutter); background: var(--plum); color: #fff; }
+.footer :focus-visible { outline-color: #fff; }
+
+@media (min-width: 48rem) {
+  .hero-copy { max-width: 62rem; padding-bottom: 5rem; }
+  .perch { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; padding-right: var(--gutter); pointer-events: none; }
+  .galah { width: clamp(11rem, 21vw, 18rem); margin-bottom: calc(clamp(11rem, 21vw, 18rem) * -0.29); pointer-events: auto; }
+  .about { grid-template-columns: 1fr 1.6fr; gap: 3rem; }
+  .menu-groups { grid-template-columns: 1fr 1fr; gap: clamp(3rem, 7vw, 7rem); }
+  .strip { overflow: visible; }
+  .strip li { flex: 2 1 0; }
+  .strip .wide { flex: 3 1 0; }
+  .visit { grid-template-columns: 1fr 1fr; }
+  .map svg { height: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .head, .crest { transition: none; }
+}

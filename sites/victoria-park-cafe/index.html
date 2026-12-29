@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Two Galahs, a corner cafe in Victoria Park</title>
+  <meta name="description" content="Coffee, breakfast and lunch on a quiet corner in Victoria Park, Perth. Open every day from early.">
+  <meta name="theme-color" content="#f7c5ce">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23d94f74'/%3E%3Cpath d='M9 13C10 5 19 3 24 9c-3 1-5 3-6 6z' fill='%23fde6ea'/%3E%3Ccircle cx='15' cy='18' r='2.5' fill='%2335131f'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Bird drawing, used twice in the hero -->
+  <svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="galah-body" viewBox="0 0 200 270">
+        <path d="M112 176 146 266 120 268 92 190z" fill="#4a5563"/>
+        <path d="M64 74C34 104 38 172 82 198c30 14 58 2 64-30 6-40-10-82-34-106z" fill="#d94f74"/>
+        <path d="M106 92c44 10 62 72 38 126-36-14-62-74-38-126z" fill="#8b97a6"/>
+        <path d="M118 128c14 8 24 24 28 42M112 152c12 8 22 22 28 38" fill="none" stroke="#5d6979" stroke-width="4" stroke-linecap="round"/>
+        <path d="M82 192v18M102 196v14" stroke="#4a5563" stroke-width="7" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="hero">
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#visit">Find us</a>
+    </nav>
+
+    <div class="hero-copy">
+      <h1>Two Galahs</h1>
+      <p class="tagline">Good coffee and a proper breakfast on a quiet corner in Vic Park.</p>
+      <p class="hours-line">Monday to Friday 6.30am to 2.30pm<br>Saturday and Sunday 7am to 2pm</p>
+      <p class="status" id="status" hidden></p>
+      <p class="actions">
+        <a class="button button-solid" href="#menu">View menu</a>
+        <a class="button button-line" href="#visit">Find us</a>
+      </p>
+    </div>
+
+    <div class="perch" aria-hidden="true">
+      <svg class="galah galah-a" viewBox="0 0 200 270">
+        <use href="#galah-body"/>
+        <g class="head">
+          <path class="crest" d="M66 44C66 14 96 0 126 18c-10 6-14 16-16 28z" fill="#fff3f5"/>
+          <circle cx="88" cy="62" r="34" fill="#e8718f"/>
+          <path d="M60 50c-18-2-24 18-12 34 4-8 12-10 18-14z" fill="#f4ead9"/>
+          <circle cx="76" cy="56" r="9" fill="#c9d0d8"/><circle cx="76" cy="56" r="5" fill="#35131f"/>
+        </g>
+      </svg>
+      <svg class="galah galah-b" viewBox="0 0 200 270">
+        <use href="#galah-body"/>
+        <g class="head">
+          <path class="crest" d="M66 44C66 14 96 0 126 18c-10 6-14 16-16 28z" fill="#fff3f5"/>
+          <circle cx="88" cy="62" r="34" fill="#e8718f"/>
+          <path d="M60 50c-18-2-24 18-12 34 4-8 12-10 18-14z" fill="#f4ead9"/>
+          <circle cx="76" cy="56" r="9" fill="#c9d0d8"/><circle cx="76" cy="56" r="5" fill="#35131f"/>
+        </g>
+      </svg>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">Named after the regulars</h2>
+      <p>When we got the keys, a pair of galahs was already on the powerline out the front, making a racket at six in the morning. They have turned up most days since. We open early for the shift workers and the school run, cook everything in a kitchen you can see from the counter, and shut in time to go to the beach. Dogs are welcome at the outside tables.</p>
+    </section>
+
+    <section class="menu" id="menu" aria-labelledby="menu-title">
+      <div class="menu-inner">
+        <h2 id="menu-title">On the menu</h2>
+        <div class="menu-groups">
+          <div>
+            <h3>Coffee</h3>
+            <ul class="dishes">
+              <li><span class="dish">Flat white</span><span class="price">$5.50</span><span class="note">Our house blend, a touch chocolatey. Oat or soy is 80c more.</span></li>
+              <li><span class="dish">Long mac, topped up</span><span class="price">$5.80</span><span class="note">A double shot with the milk to the top, the way Perth likes it.</span></li>
+              <li><span class="dish">Iced latte</span><span class="price">$7.00</span><span class="note">Two shots over ice for the 38&#8209;degree days.</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Food</h3>
+            <ul class="dishes">
+              <li><span class="dish">Bacon and egg roll</span><span class="price">$13.50</span><span class="note">Two fried eggs, smoky bacon and tomato relish on a milk bun.</span></li>
+              <li><span class="dish">Chilli scrambled eggs</span><span class="price">$22.00</span><span class="note">Soft eggs, chilli oil, feta and spring onion on sourdough.</span></li>
+              <li><span class="dish">Toasted banana bread</span><span class="price">$8.50</span><span class="note">Baked here each morning, with salted butter.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Around the corner shop</h2>
+      <ul class="strip" tabindex="0" aria-label="Illustrations of the cafe">
+        <li class="wide">
+          <svg viewBox="0 0 480 320" role="img" aria-label="The shopfront, with a pink striped awning and two outside tables">
+            <rect width="480" height="320" fill="#cfe0ea"/><rect y="262" width="480" height="58" fill="#b9c0c9"/>
+            <rect x="70" y="52" width="340" height="212" fill="#fff"/><rect x="70" y="38" width="340" height="22" fill="#4a5563"/>
+            <rect x="94" y="136" width="176" height="96" fill="#5d7f92"/><path d="M94 232 176 136h34l-82 96z" fill="#7d9dae"/>
+            <rect x="302" y="126" width="80" height="138" fill="#d94f74"/><rect x="316" y="142" width="52" height="62" fill="#5d7f92"/><circle cx="312" cy="216" r="4" fill="#fff"/>
+            <path d="M58 78h364l14 42H44z" fill="#fff"/>
+            <g fill="#d94f74"><path d="M58 78h36l-8 42H44zM131 78h36l-3 42h-39zM204 78h36l1 42h-39zM277 78h36l6 42h-39zM350 78h36l12 42h-40z"/></g>
+            <g stroke="#35131f" stroke-width="5" stroke-linecap="round"><path d="M100 250h62M131 250v42M116 292h30M204 250h62M235 250v42M220 292h30"/></g>
+          </svg>
+        </li>
+        <li>
+          <svg viewBox="0 0 320 320" role="img" aria-label="A flat white from above, with a fern poured in the milk">
+            <rect width="320" height="320" fill="#d94f74"/><circle cx="154" cy="164" r="122" fill="#f7c5ce"/><circle cx="154" cy="164" r="86" fill="#eda9b6"/>
+            <path d="M226 118c44-26 68 10 32 38l-26 14z" fill="#fff"/><circle cx="154" cy="164" r="76" fill="#fff"/><circle cx="154" cy="164" r="66" fill="#8a4b2a"/>
+            <g fill="none" stroke="#f8e6d2" stroke-width="9" stroke-linecap="round"><path d="M154 114v100M154 144c-10-12-20-14-28-12M154 144c10-12 20-14 28-12M154 168c-14-14-26-16-36-13M154 168c14-14 26-16 36-13M154 192c-12-12-22-14-32-11M154 192c12-12 22-14 32-11"/></g>
+          </svg>
+        </li>
+        <li>
+          <svg viewBox="0 0 320 320" role="img" aria-label="A bacon and egg roll on a plate">
+            <rect width="320" height="320" fill="#4a5563"/><ellipse cx="160" cy="244" rx="138" ry="30" fill="#e3e7eb"/><ellipse cx="160" cy="238" rx="112" ry="20" fill="#fff"/>
+            <path d="M66 206h188c4 26-10 34-30 34H96c-20 0-34-8-30-34z" fill="#c98341"/>
+            <path d="M58 200c14-14 26 8 42-2s28 10 46 0 28 10 46 0 26 10 40 0 24 0 30 4c-4 14-14 14-22 14H80c-10 0-20-4-22-16z" fill="#b23b3f"/>
+            <path d="M54 184c20-14 40-6 56-10s40-6 58 0 60-8 98 10c2 14-14 16-26 14-16 14-28-2-44 4s-34 4-52-2-28 6-46 0-42 4-44-16z" fill="#fff"/><path d="M120 176c14-12 48-12 60 0z" fill="#f5b52e"/>
+            <path d="M60 172c0-62 46-92 100-92s100 30 100 92z" fill="#dd9a55"/><g fill="#f8e6d2"><ellipse cx="124" cy="116" rx="7" ry="4"/><ellipse cx="164" cy="102" rx="7" ry="4"/><ellipse cx="200" cy="122" rx="7" ry="4"/><ellipse cx="156" cy="132" rx="7" ry="4"/></g>
+          </svg>
+        </li>
+        <li class="wide">
+          <svg viewBox="0 0 480 320" role="img" aria-label="A jacaranda in flower over the footpath, with a dog lying in the shade">
+            <rect width="480" height="320" fill="#f7c5ce"/><rect y="250" width="480" height="70" fill="#e3e7eb"/>
+            <path d="M226 256c10-50 4-80-28-116l14-8 28 34 26-46 14 8-26 62c-4 26-2 44 6 66z" fill="#5b3a3a"/>
+            <g fill="#8069b8"><circle cx="150" cy="112" r="56"/><circle cx="222" cy="74" r="62"/><circle cx="304" cy="86" r="58"/><circle cx="346" cy="130" r="42"/></g>
+            <g fill="#a593d4"><circle cx="168" cy="90" r="26"/><circle cx="244" cy="54" r="30"/><circle cx="318" cy="76" r="24"/></g>
+            <g fill="#8069b8"><ellipse cx="120" cy="272" rx="8" ry="4"/><ellipse cx="176" cy="290" rx="8" ry="4"/><ellipse cx="292" cy="276" rx="8" ry="4"/><ellipse cx="400" cy="296" rx="8" ry="4"/></g>
+            <path d="M318 284c0-26 24-32 50-30 8-18 32-20 40-4l12 6c0 12-10 14-20 13l-2 19z" fill="#35131f"/><path d="M372 240c-8 2-12 14-8 24 8 0 12-10 14-20z" fill="#5b3a3a"/><circle cx="398" cy="250" r="3" fill="#fff"/>
+          </svg>
+        </li>
+      </ul>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="visit-details">
+        <h2 id="visit-title">Find us</h2>
+        <address>
+          Shop 4, 1 Galah Lane<br>Victoria Park WA 6100<br>
+          <a href="tel:+61855500142">(08) 5550 0142</a>
+        </address>
+        <p>There is free one-hour parking on the street and a bike rack by the door. No bookings, just turn up.</p>
+        <table>
+          <caption>Opening hours</caption>
+          <tbody id="hours">
+            <tr data-day="1"><th scope="row">Monday</th><td>6.30am to 2.30pm</td></tr>
+            <tr data-day="2"><th scope="row">Tuesday</th><td>6.30am to 2.30pm</td></tr>
+            <tr data-day="3"><th scope="row">Wednesday</th><td>6.30am to 2.30pm</td></tr>
+            <tr data-day="4"><th scope="row">Thursday</th><td>6.30am to 2.30pm</td></tr>
+            <tr data-day="5"><th scope="row">Friday</th><td>6.30am to 2.30pm</td></tr>
+            <tr data-day="6"><th scope="row">Saturday</th><td>7am to 2pm</td></tr>
+            <tr data-day="0"><th scope="row">Sunday</th><td>7am to 2pm</td></tr>
+          </tbody>
+        </table>
+        <p class="small">Public holiday hours can differ, so give us a ring first.</p>
+      </div>
+      <figure class="map">
+        <svg viewBox="0 0 520 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Simple drawn map showing the cafe on the corner of Galah Lane, just off Albany Highway">
+          <rect width="520" height="560" fill="#dfe4e9"/>
+          <path d="M340 40h150v130H400z" fill="#b9d3b4"/>
+          <g stroke="#fff" fill="none"><path d="M-20 90 540 520" stroke-width="54"/><path d="M-10 420 330 -20M170 580 520 130" stroke-width="26"/><path d="M-10 250 150 580M330 -10 540 250" stroke-width="16"/></g>
+          <g font-family="Hanken Grotesk, sans-serif" font-weight="600" fill="#35131f" font-size="18"><text transform="translate(133 211) rotate(37.5)">Albany Highway</text><text transform="translate(222 524) rotate(-52)">Galah Lane</text><text x="404" y="100">Park</text></g>
+          <path d="M296 398c-34-40-46-58-46-82a46 46 0 0 1 92 0c0 24-12 42-46 82z" fill="#b52c54"/><circle cx="296" cy="316" r="17" fill="#fff"/>
+        </svg>
+        <figcaption>Drawn map, not to scale. Your live map goes here.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Two Galahs. This is a sample website and the cafe is fictional.</p>
+    <a href="#top">Back to top</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
